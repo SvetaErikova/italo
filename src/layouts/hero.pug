@@ -1,0 +1,64 @@
+include ../components/index
+block variables
+
+- var activePage = activePage
+- var pageClass = pageClass
+
+doctype html
+html(lang="ru-RU" dir="ltr")
+  head
+    <!--[if IE]>
+    meta(http-equiv='X-UA-Compatible' content="IE = edge")
+    <![endif]-->
+    meta(name="viewport" content="width=device-width,initial-scale=1")
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Italo</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <link rel="icon" sizes="192x192" href="./assets/img/favicon/192x192.png" type="image/png">
+    <link rel="icon" sizes="128x128" href="./assets/img/favicon/128x128.png" type="image/png">
+    <link rel="apple-touch-icon" href="./assets/img/favicon/152x152-b.png" type="image/png">
+    <link rel="apple-touch-icon" sizes="48x48" href="./assets/img/favicon/48x48-b.png" type="image/png">
+    <link rel="apple-touch-icon" sizes="76x76" href="./assets/img/favicon/76x76-b.png" type="image/png">
+    <link rel="apple-touch-icon" sizes="120x120" href="./assets/img/favicon/120x120-b.png" type="image/png">
+    <link rel="apple-touch-icon" sizes="152x152" href="./assets/img/favicon/152x152.png" type="image/png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/img/favicon/favicon-16x16.png">
+    <link rel="mask-icon" href="./assets/img/favicon/safari-pinned-tab-333x333.svg" color="#5bbad5">
+    <meta name="robots" content="all" />
+    <meta name="author" content="Italo">
+    <meta name="theme-color" content="#171717">
+    <meta name="url" content="">
+    <meta name="msapplication-TileColor" content="#171717">
+    <meta name="msapplication-config" content="/browserconfig.xml">
+
+
+    link(rel="stylesheet" type='text/css' href="https://unitbox.one/dist/css/normalize.css ")
+    link(rel="stylesheet" type='text/css' href="./assets/css/libs.min.css")
+    link(rel="stylesheet" type='text/css' href="./assets/css/main.css")
+
+    <!--[if lt IE 9]>
+    script(src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv-printshiv.min.js")
+    <![endif]-->
+  body
+    .page.loading
+      include ../components/preloader/preloader
+      include ../components/header/header
+      main
+        include ../components/menu/menu
+        block content
+      include ../components/footer/footer
+
+    //
+    script(src="https://unpkg.com/split-type")
+    script(src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js")
+    script(src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js")
+
+    //
+    script(src="./assets/js/libs.min.js")
+
+    script(src="./assets/js/main.js")
+    script(src="./glb/script.js")
+
+    block script

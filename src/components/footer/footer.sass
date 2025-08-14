@@ -1,0 +1,67 @@
+.footer
+  position: relative
+  //margin-top: -100lvh
+  //height: 200lvh
+  letter-spacing: .01em
+  text-transform: uppercase
+  color: var(--g)
+  z-index: 5
+  background-color: #FFFFFF
+  @media (min-width: 641px)
+    letter-spacing: -.04em
+  &__container
+    //position: sticky
+    //top: 0
+    display: flex
+    flex-direction: column
+    gap: calc(var(--u-ritmo-verticale-vw) * 2)
+    //height:  calc(100vh - var(--u-ritmo-verticale-vw) * 12)
+    padding:  calc(var(--u-ritmo-verticale-vw) * 1)
+    @media (min-width: 641px)
+      flex-direction: row
+      justify-content: space-between
+      //height:  calc(100vh - var(--u-ritmo-verticale-vw) * 13)
+  &__logo
+    min-width: calc(100vh - var(--u-ritmo-verticale-vw) * 122)
+  &__content
+    display: flex
+    flex-direction: column-reverse
+    justify-content: center
+    align-items: center
+    gap: calc(var(--u-ritmo-verticale-vw) * 5)
+    @media (min-width: 641px)
+      flex-direction: column
+      align-items: flex-start
+      gap: calc(var(--u-ritmo-verticale-vw) * 3)
+    p
+      text-transform: uppercase
+      background-color: #171717
+      color: var(--text-white)
+      font-size: calc(var(--u-ritmo-verticale-vw) * 2)
+      line-height: calc(var(--u-ritmo-verticale-vw) * 2.5)
+      @media (min-width: 641px)
+        font-size: calc(var(--u-ritmo-verticale-vw) * 2.25)
+        line-height: calc(var(--u-ritmo-verticale-vw) * 3)
+
+
+  &__copyright
+    display: flex
+    align-items: center
+    justify-content: flex-end
+      font-size: calc(var(--u-ritmo-verticale-vw) * 2)
+      line-height: calc(var(--u-ritmo-verticale-vw) * 2.5)
+    gap: calc(var(--u-ritmo-verticale-vw) * 1)
+    @media (min-width: 641px)
+      font-size: calc(var(--u-ritmo-verticale-vw) * 2.25)
+      line-height: calc(var(--u-ritmo-verticale-vw) * 3)
+    .link-ritm
+      display: inline-block
+      width: calc(var(--u-ritmo-verticale-vw) * 6)
+      height: auto
+      background-image: url(../img/ritmo.svg)
+      background-repeat: no-repeat
+      background-size: contain
+      aspect-ratio: 48 / 24
+
+
+

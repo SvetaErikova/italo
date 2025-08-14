@@ -1,0 +1,73 @@
+.hero
+  //aspect-ratio: 375/776
+  //background-color: #171717
+  top: 0
+  position: sticky
+  color: var(--text-white)
+  //padding-bottom: 100vh
+  height: 100vh
+  width: 100%
+  @media (min-width: 641px)
+    aspect-ratio: 1528/936
+  &__bck
+    position: absolute
+    inset: 0
+    z-index: -1
+  &__content
+    display: flex
+    flex-direction: column
+    align-items: center
+  &__title
+    margin-top: 40%
+    position: relative
+    z-index: 2
+    @media (min-width: 641px)
+      margin-top: 23vh
+      margin-left: calc(var(--u-ritmo-verticale-vw) * 13)
+    h1
+      text-transform: uppercase
+      -webkit-text-stroke: 0.5px
+      font-size: calc(var(--u-ritmo-verticale-vw) * 5)
+      line-height: calc(var(--u-ritmo-verticale-vw) * 5)
+      margin: 0
+      @media (min-width: 641px)
+        letter-spacing: -0.05em
+        font-size: calc(var(--u-ritmo-verticale-vw) * 11.5)
+        line-height: calc(var(--u-ritmo-verticale-vw) * 10)
+        -webkit-text-stroke: 2px
+        //max-width: calc(var(--u-ritmo-verticale-vw) * 142)
+        span
+          display: block
+        .js-split-text:first-child
+          margin-right: calc(var(--u-ritmo-verticale-vw) * -2)
+          display: flex
+          justify-content: end
+
+  &__media
+    width: 100vw
+    aspect-ratio: 375/344
+    height: auto
+    position: absolute
+    bottom: 0
+    translate:  -50% 0
+    left: 50%
+    display: flex
+    mix-blend-mode: luminosity
+    @media (min-width: 641px)
+      width: calc(var(--u-ritmo-verticale-vw) * 58)
+      aspect-ratio: 624/568
+      transition: .8s ease-in-out
+      max-width: 50vh
+    video, img
+      object-fit: cover
+#hero-bck
+  position: absolute
+  inset: 0
+  pointer-events: none
+.hero ~ .block
+  z-index: 5
+  position: relative
+  background-color: #FFFFFF
+
+//new
+

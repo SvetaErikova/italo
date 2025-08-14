@@ -1,0 +1,57 @@
+@media (max-width: 640px)
+  .menu
+    background-color: #171717
+    position: fixed
+    z-index: 50
+    padding: var(--headerHeight) calc(var(--u-ritmo-verticale-vw) * 1)
+    height: calc(100svh - var(--headerHeight) + 1px)
+    pointer-events: none
+    translate:  0 -100%
+    transition: .8s cubic-bezier(.85,0,.15,1)
+    color: #E8E8E8
+    width: calc(100vw - var(--u-ritmo-verticale-vw) * 2)
+    display: flex
+    flex-direction: column
+    gap: calc(var(--u-ritmo-verticale-vw) * 3)
+    overflow-y: auto
+    //&:after
+    //  content: ""
+    //  background-image: url("../img/menu-bck.png")
+    //  position: absolute
+    //  inset: 0
+    //  pointer-events: none
+    &.is_active
+      translate: 0 0
+      pointer-events: auto
+      opacity: .9
+    &__content
+      display: flex
+      flex-direction: column
+      justify-content: space-between
+      height: 100%
+      padding: calc(var(--u-ritmo-verticale-vw) * 3)
+
+
+
+  .nav
+    display: flex
+    flex-direction: column
+    align-items: center
+    gap: calc(var(--u-ritmo-verticale-vw) * 2)
+    &__link
+      font-size: calc(var(--u-ritmo-verticale-vw) * 4)
+      line-height: calc(var(--u-ritmo-verticale-vw) * 3)
+      background-color: var(--text-white)
+      color: var(--default-text)
+      display: flex
+      align-items: center
+      transition: var(--transition)
+      padding-left: calc(var(--u-ritmo-verticale-vw) * 3)
+      &:after
+        content: ''
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11' viewBox='0 0 11 11' fill='none'%3E%3Cpath d='M10.5 0.5V9.5H8.5V2.5H1.5V0.5H10.5Z' fill='%231E1E1E' stroke='%231E1E1E'/%3E%3Cpath d='M1 8L6 3L8 1L10 3L8 5L3 10L1 8Z' fill='%231E1E1E' stroke='%231E1E1E'/%3E%3C/svg%3E")
+        background-repeat: no-repeat
+        background-position: calc(var(--u-ritmo-verticale-vw) * 1) calc(var(--u-ritmo-verticale-vw) * .5)
+        display: inline-block
+        aspect-ratio: 1/1
+        width: calc(var(--u-ritmo-verticale-vw) * 3)

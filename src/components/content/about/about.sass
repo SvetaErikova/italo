@@ -1,0 +1,88 @@
+.about
+  position: relative
+  @media (max-width: 640px)
+    padding-top: calc(var(--u-ritmo-verticale-vw) * 9)
+  video
+    position: absolute
+    inset: 0
+    object-fit: cover
+    z-index: -1
+    scale: (1 -1)
+    mix-blend-mode: difference
+  .logo
+    aspect-ratio: 976/272
+    width: calc(var(--u-ritmo-verticale-vw) * 22)
+  .title
+    .-desk
+      margin: 0 calc(var(--u-ritmo-verticale-vw) * 9) calc(var(--u-ritmo-verticale-vw) * 7) calc(var(--u-ritmo-verticale-vw) * 32.125)
+      .js-split-text:first-child
+        text-align: right
+    .-mob
+      margin-bottom: calc(var(--u-ritmo-verticale-vw) * 3)
+      .js-split-text:first-child
+        font-size: calc(var(--u-ritmo-verticale-vw) * 2.5)
+        line-height: calc(var(--u-ritmo-verticale-vw) * 3)
+        margin-left: calc(var(--u-ritmo-verticale-vw) * 3)
+      .js-split-text:last-child
+        font-size: calc(var(--u-ritmo-verticale-vw) * 4.25)
+        line-height: calc(var(--u-ritmo-verticale-vw) * 4)
+
+  &__text
+    display: flex
+    flex-direction: column
+    padding: calc(var(--u-ritmo-verticale-vw) * 1)
+    text-transform: uppercase
+    font-size: calc(var(--u-ritmo-verticale-vw) * 2)
+    line-height: calc(var(--u-ritmo-verticale-vw) * 2)
+    margin-left: calc(var(--u-ritmo-verticale-vw) * 3)
+    margin-bottom: calc(var(--u-ritmo-verticale-vw) * 9)
+    @media (min-width: 641px)
+      font-size: calc(var(--u-ritmo-verticale-vw) * 5)
+      line-height: calc(var(--u-ritmo-verticale-vw) * 5)
+      margin-bottom: calc(var(--u-ritmo-verticale-vw) * 25)
+      display: grid
+      gap: calc(var(--u-ritmo-verticale-vw) * 7)
+      grid-template-columns: calc(var(--u-ritmo-verticale-vw) * 50) calc(var(--u-ritmo-verticale-vw) * 79)
+  &__info
+    figure
+      display: flex
+      flex-direction: column
+      margin: 0
+      margin-bottom: calc(var(--u-ritmo-verticale-vw) * 4)
+      figcaption
+        text-align: right
+        font-size: calc(var(--u-ritmo-verticale-vw) * 2)
+        line-height: calc(var(--u-ritmo-verticale-vw) * 2)
+        -webkit-text-stroke: 0.5px
+        text-transform: uppercase
+        margin-right: calc(var(--u-ritmo-verticale-vw) * .5)
+      img
+        width: 100%
+        aspect-ratio: 1/1
+        margin-left: auto
+        @media (min-width: 641px)
+          width: calc(var(--u-ritmo-verticale-vw) * 79)
+    &__text
+      text-transform: uppercase
+      letter-spacing: -0.08
+      padding: 0 0   calc(var(--u-ritmo-verticale-vw) * 3)
+      .-desk
+        font-size: calc(var(--u-ritmo-verticale-vw) * 4)
+        line-height: calc(var(--u-ritmo-verticale-vw) * 4)
+        padding: calc(var(--u-ritmo-verticale-vw) * 1)
+        text-align: right
+        margin-left: calc(var(--u-ritmo-verticale-vw) * 18.75)
+        p:nth-child(3)
+          margin-bottom: calc(var(--u-ritmo-verticale-vw) * 4)
+      .-mob
+        display: flex
+        flex-direction: column
+        gap: calc(var(--u-ritmo-verticale-vw) * 2)
+        font-size: calc(var(--u-ritmo-verticale-vw) * 2)
+        line-height: calc(var(--u-ritmo-verticale-vw) * 2)
+        p:not(:first-child)
+          margin-left: calc(var(--u-ritmo-verticale-vw) * 3)
+        p:first-child
+          font-size: calc(var(--u-ritmo-verticale-vw) * 4.25)
+          line-height: calc(var(--u-ritmo-verticale-vw) * 4)
+          -webkit-text-stroke: 0.7px

@@ -1,0 +1,18 @@
+.artists
+  --columns: 3
+  .block--elements
+    @media (min-width: 641px)
+      margin-right: calc(var(--u-ritmo-verticale-vw) * 17)
+  .card
+    &--title
+      font-size: calc(var(--u-ritmo-verticale-vw) * 2)
+      line-height: calc(var(--u-ritmo-verticale-vw) * 2)
+      @media (min-width: 641px)
+        font-size: calc(var(--u-ritmo-verticale-vw) * 4)
+        line-height: calc(var(--u-ritmo-verticale-vw) * 4)
+  .block--elements:not(.is_open) .card:nth-child(n+7)
+    display: none
+
+  .button-more
+    @media (min-width: 641px)
+      margin-right: calc(var(--u-ritmo-verticale-vw) * -16)

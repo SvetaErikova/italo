@@ -1,0 +1,27 @@
+.gigs
+  --columns: 2
+  .card
+    &--content
+      background-color: var(--dark-bck)
+      color: var(--text-white)
+    &--title
+      letter-spacing: -0.01em
+      -webkit-text-stroke: 0.5px
+      font-size: calc(var(--u-ritmo-verticale-vw) * 2)
+      line-height: calc(var(--u-ritmo-verticale-vw) * 2.5)
+      @media (min-width: 641px)
+        font-size: calc(var(--u-ritmo-verticale-vw) * 4)
+        line-height: calc(var(--u-ritmo-verticale-vw) * 5)
+        -webkit-text-stroke: 1px
+    &--text
+      font-size: calc(var(--u-ritmo-verticale-vw) * 2)
+      line-height: calc(var(--u-ritmo-verticale-vw) * 2.5)
+      @media (min-width: 641px)
+        font-size: calc(var(--u-ritmo-verticale-vw) * 2.5)
+        line-height: calc(var(--u-ritmo-verticale-vw) * 3)
+  .block--elements:not(.is_open) .card:nth-child(n+3)
+    @media (min-width: 641px)
+      display: none
+  .block--elements:not(.is_open) .card:nth-child(n + 2)
+    @media (max-width: 640px)
+      display: none

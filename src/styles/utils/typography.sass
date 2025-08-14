@@ -1,0 +1,144 @@
+
+@font-face
+  font-family: 'TT_Fors_Bold'
+  font-weight: 700
+  font-style: normal
+  src: url('../fonts/TT_Fors_Bold.woff2') format('woff2'), url('../fonts/TT_Fors_Bold.woff') format('woff'), url('../fonts/TT_Fors_Bold.ttf') format('truetype'), url('../fonts/TT_Fors_Bold.otf') format('opentype')
+
+html
+  font-weight: 700
+  letter-spacing: -0.05em
+  font-family: 'TT_Fors_Bold', sans-serif
+  text-size-adjust: none
+  -webkit-text-size-adjust: none
+  --default-text: #1E1E1E
+  --text-white: #fff
+  --dark-bck: #1E1E1E
+  color: var(--default-text)
+  scroll-behavior: smooth
+  --transition: 0.18s linear
+  --u-ritmo-verticale-vw: 0.523560209424084vw
+  @media(max-width: 640px)
+    --u-ritmo-verticale-vw: 2.133333333333333vw
+
+body
+  background-color: #FFFFFF
+  font-weight: 700
+  position: relative
+main
+  display: flex
+  flex-direction: column
+img, video, picture
+  width: 100%
+  height: 100%
+picture
+  display: flex
+a
+  color: currentColor
+  text-decoration: none
+p
+  margin: 0
+
+.-desk
+  @media(max-width: 640px)
+    display: none !important
+.-mob
+  @media(min-width: 641px)
+    display: none !important
+.block
+
+
+.lineParent,
+.SplitTextParent
+  display: block
+  overflow: hidden
+  white-space: nowrap
+
+.SplitTextChild
+  transition: var(--transition)
+  translate: 0 110%
+
+.slide_up
+  display: inline-block
+  overflow-y: clip
+  height: auto
+  white-space: nowrap
+  span
+    position: relative
+    display: inline-block
+    transition: transform .3s
+    &::before
+      position: absolute
+      top: 100%
+      left: 0
+      display: inline-block
+      width: 100%
+      height: 100%
+      content: attr(data-hover)
+      transform: translate3d(0, 0, 0)
+  &:hover span
+    transform: translateY(-100%)
+
+
+.is_overflow
+  overflow: hidden
+
+@media(min-width: 641px)
+  .btn-marquee
+    -webkit-tap-highlight-color: transparent
+    //background-color: #000
+    //color: #fff
+    cursor: pointer
+    //overflow: hidden
+    position: relative
+    display: inline-block
+    text-transform: uppercase
+
+  .btn-marquee span
+    display: grid
+    position: absolute
+    top: 0
+    left: 0
+    right: 0
+    bottom: 0
+    place-items: center
+    transition: opacity 0.2s ease
+
+  .btn-marquee span:last-child
+    --start: 0em
+    animation: marquee var(--speed) linear infinite
+    animation-play-state: paused
+    opacity: 0
+    position: relative
+    text-shadow: #000 var(--spacing) 0, #000 calc(var(--spacing) * -1) 0, #000 calc(var(--spacing) * -2) 0
+
+  .btn-marquee:hover span:last-child
+    animation-play-state: running
+    opacity: 1
+
+  .btn-marquee:hover span:first-child
+    opacity: 0
+  .btn-marquee-1
+    --start: -5em
+    --spacing: 8em
+    --end: 8em
+    --speed: 2s
+  .btn-marquee-2
+    --spacing: 6.5em
+    --end: 6.5em
+    --speed: 1.8s
+  .btn-marquee-3
+    --spacing: 6em
+    --end: 6em
+    --speed: 1.1s
+  .btn-marquee-4
+    --spacing: 2em
+    --end: 2em
+    --speed: .6s
+  @keyframes marquee
+    0%
+      transform: translateX(var(--start))
+
+    100%
+      transform: translateX(var(--end))
+

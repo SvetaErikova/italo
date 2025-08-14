@@ -1,0 +1,138 @@
+.block--elements
+  display: flex
+  flex-direction: column
+  gap: calc(var(--u-ritmo-verticale-vw) * 2)
+  @media (min-width: 641px)
+    gap: calc(var(--u-ritmo-verticale-vw) * 1)
+    display: grid
+    grid-template-columns: repeat(var(--columns), 1fr)
+.block:not(.about):not(.hero)
+  padding-bottom: calc(var(--u-ritmo-verticale-vw) * 9)
+  @media (min-width: 641px)
+    padding-bottom: calc(var(--u-ritmo-verticale-vw) * 13)
+.title
+  text-transform: uppercase
+  -webkit-text-stroke: 0.7px
+  @media (min-width: 641px)
+    -webkit-text-stroke: 1px
+    font-size: calc(var(--u-ritmo-verticale-vw) * 6.75)
+    line-height: calc(var(--u-ritmo-verticale-vw) * 7)
+.subtitle
+  text-transform: uppercase
+  -webkit-text-stroke: 0.7px
+  font-size: calc(var(--u-ritmo-verticale-vw) * 3)
+  line-height: calc(var(--u-ritmo-verticale-vw) * 3)
+  letter-spacing: -0.02em
+  @media (min-width: 641px)
+    -webkit-text-stroke: 1px
+    font-size: calc(var(--u-ritmo-verticale-vw) * 4)
+    line-height: calc(var(--u-ritmo-verticale-vw) * 4)
+.title, .subtitle
+  @media (min-width: 641px)
+    margin-left: calc(var(--u-ritmo-verticale-vw) * 58)
+.card
+  position: relative
+  &--image
+    display: flex
+  &--label
+    position: absolute
+    top: 0
+    left: 0
+    text-transform: uppercase
+    color: var(--text-white)
+    padding: calc(var(--u-ritmo-verticale-vw) * 1) calc(var(--u-ritmo-verticale-vw) * 2)
+    font-size: calc(var(--u-ritmo-verticale-vw) * 1.5)
+    line-height: calc(var(--u-ritmo-verticale-vw) * 2)
+    -webkit-text-stroke: 0.2px
+    background-color: var(--dark-bck)
+    @media (min-width: 641px)
+      font-size: calc(var(--u-ritmo-verticale-vw) * 2.5)
+      line-height: calc(var(--u-ritmo-verticale-vw) * 3)
+      -webkit-text-stroke: 0.5px
+.releases a.card:after,
+.gigs a.card:after
+  content: ''
+  position: absolute
+  top: 0
+  left: auto
+  right: 0
+  background-color: #fff
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='25' height='25' viewBox='0 0 25 25' fill='none'%3E%3Cpath d='M24.3002 0.700195L1.70056 0.700196L1.70056 3.90039L21.1 3.90039L21.1 23.2998L24.3002 23.2998L24.3002 0.700195Z' fill='%231E1E1E' stroke='%231E1E1E' stroke-width='1.4'/%3E%3Cpath d='M3.39997 24L19 8.40005L22.6 4.80005L20.2 2.40003L16.6 6.00005L0.999975 21.6L3.39997 24Z' fill='%231E1E1E' stroke='%231E1E1E' stroke-width='1.4'/%3E%3C/svg%3E")
+  background-repeat: no-repeat
+  background-position: calc(var(--u-ritmo-verticale-vw) * 1.5)  calc(var(--u-ritmo-verticale-vw) * .5)
+  width: 24px
+  aspect-ratio: 1/1
+  padding: calc(var(--u-ritmo-verticale-vw) * .5) calc(var(--u-ritmo-verticale-vw) * .5) calc(var(--u-ritmo-verticale-vw) * 1.5) calc(var(--u-ritmo-verticale-vw) * 1.5)
+  opacity: 0
+  transition: var(--transition)
+.releases a.card:hover:after,
+.gigs a.card:hover:after
+  opacity: 1
+
+.button-more
+  cursor: pointer
+  //margin-top: calc(var(--u-ritmo-verticale-vw) * 1)
+  border: 2px solid #1E1E1E
+  -webkit-text-stroke: 0.5px
+  text-transform: uppercase
+  font-size: calc(var(--u-ritmo-verticale-vw) * 2.5)
+  line-height: calc(var(--u-ritmo-verticale-vw) * 3)
+  grid-column: span var(--columns)
+  padding: 0  calc(var(--u-ritmo-verticale-vw) * 1) 0  calc(var(--u-ritmo-verticale-vw) * 2.5)
+  width: max-content
+  margin-left: auto
+  transition: var(--transition)
+  .icon-arrow
+    display: inline-block
+    width: calc(var(--u-ritmo-verticale-vw) * 1.375)
+    aspect-ratio: 1/1
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='12' viewBox='0 0 13 12' fill='none'%3E%3Cpath d='M12 11.5V1.5H10V9.5H2V11.5H12Z' fill='%231E1E1E' stroke='%231E1E1E'/%3E%3Cpath d='M1.5 3L5.5 7L8.5 10L10.5 8L7.5 5L3.5 1L1.5 3Z' fill='%231E1E1E' stroke='%231E1E1E'/%3E%3C/svg%3E")
+    background-repeat: no-repeat
+    background-size: contain
+    margin-left: calc(var(--u-ritmo-verticale-vw) * 1)
+    transition: var(--transition)
+    rotate: -45deg
+  &:hover
+    background-color: #1E1E1E
+    color: var(--text-white)
+    .icon-arrow
+      rotate: 0deg
+      filter: invert(1)
+
+
+.artists .container, .releases .container, .gigs .container, .about .container
+  @media (max-width: 640px)
+    padding: 0  calc(var(--u-ritmo-verticale-vw) * 1)
+
+
+.links
+  display: flex
+  flex-direction: column
+  text-transform: uppercase
+  align-items: center
+  gap: calc(var(--u-ritmo-verticale-vw) * .5)
+  @media (min-width: 641px)
+    align-items: flex-end
+    font-size: calc(var(--u-ritmo-verticale-vw) * 2.5)
+    line-height: calc(var(--u-ritmo-verticale-vw) * 3)
+  &__item
+    background-color: var(--text-white)
+    color: var(--default-text)
+    display: flex
+    align-items: center
+    transition: var(--transition)
+    padding-left: calc(var(--u-ritmo-verticale-vw) * 3)
+    overflow: hidden
+    &:after
+      content: ''
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11' viewBox='0 0 11 11' fill='none'%3E%3Cpath d='M10.5 0.5V9.5H8.5V2.5H1.5V0.5H10.5Z' fill='%231E1E1E' stroke='%231E1E1E'/%3E%3Cpath d='M1 8L6 3L8 1L10 3L8 5L3 10L1 8Z' fill='%231E1E1E' stroke='%231E1E1E'/%3E%3C/svg%3E")
+      background-repeat: no-repeat
+      background-position: calc(var(--u-ritmo-verticale-vw) * 1) calc(var(--u-ritmo-verticale-vw) * .5)
+      display: inline-block
+      aspect-ratio: 1/1
+      width: calc(var(--u-ritmo-verticale-vw) * 3)
+    &:not(:first-child)
+      letter-spacing: -.01em
+
+    &:hover
+      filter: invert(1)
